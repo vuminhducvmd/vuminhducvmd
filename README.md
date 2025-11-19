@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Minh Duc
 
-<!--
-**vuminhducvmd/vuminhducvmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a penultimate-year student at the National University of Singapore (NUS)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently Working On
+- Text-to-Speech (TTS) Systems  
+- Discrete Audio Tokenization
+- High-Dimensional Statistics
+
+---
+
+## 🎯 Research Interests
+- Speech & Audio Processing (ASR/TTS, speech LLMs, discrete tokens)  
+- Large Language Models (alignment, RLHF, inference sampling)  
+- Scientific Computing (ODE/PDE solvers, numerical optimization, physics-inspired modelling)  
+- Quantitative Finance   
+- Probabilistic Modelling & Stochastic Processes
+
+---
+
